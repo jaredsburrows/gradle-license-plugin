@@ -14,7 +14,7 @@ kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "ko
 ktlint = { id = "org.jlleitschuh.gradle.ktlint", version = "15.0.1" }
 
 [libraries]
-activity-compose = { module = "androidx.activity:activity-compose", version = "1.13.0" }
+activity-compose = { module = "androidx.activity:activity-compose", version = "1.13.1" }
 compose-bom = { module = "androidx.compose:compose-bom", version = "2026.09.00" }
 compose-material3 = { module = "androidx.compose.material3:material3" }
 compose-ui = { module = "androidx.compose.ui:ui" }
